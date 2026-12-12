@@ -1,0 +1,3 @@
+Archivo — Copyright The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+SIL Open Font License 1.1: uso e redistribuição livres, incluindo em websites. Texto da licença: https://openfontlicense.org
+Ficheiro: subconjunto "latin" da versão variável distribuída pelo Google Fonts.
